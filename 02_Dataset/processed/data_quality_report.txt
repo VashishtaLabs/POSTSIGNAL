@@ -1,0 +1,9 @@
+POSTSIGNAL - DATA QUALITY REPORT
+========================================
+Original records: 37352
+Cleaned records: 33089
+Latest video records: 16307
+Unavailable records: 9
+Zero-view records: 0
+Missing publishing timestamps: 0
+Missing trending dates: 0
