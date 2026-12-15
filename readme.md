@@ -1,0 +1,10 @@
+- Project introduction
+- Problem statement
+- Project objectives
+- Technology stack
+- Dataset description
+- Python analysis
+- Oracle SQL analysis
+- Power BI dashboard screenshots
+- Website link
+- GitHub repository link
